@@ -1,0 +1,16 @@
+name: codebase-explain
+version: 0.1.0
+description: 使用简洁易懂的方式解释代码库的结构、功能和逻辑，帮助开发者快速理解和上手项目。
+category: development
+tags: [
+  "codebase",
+  "explanation",
+  "development"
+]
+authors: [
+  yikeke
+]
+license: MIT
+created: 2026-07-26
+updated: 2026-07-26
+status: stable

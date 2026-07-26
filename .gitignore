@@ -1,0 +1,21 @@
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Generated and temporary files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+tmp/
+
+# Unpublished skill ideas and collected material
+/inbox/
